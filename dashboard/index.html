@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🚚 Smart Chain Supply Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>🚚 Smart Chain Supply Dashboard</h1>
+    <h2>AI-Powered Real-Time Supply Chain Optimization</h2>
+    <p>Real-Time AI Powered Logistics Simulation</p>
+  </header>
+
+  <section class="controls">
+    <label>Source:</label>
+    <select id="source">
+      <option value="Warehouse_A">Warehouse A</option>
+      <option value="Warehouse_B">Warehouse B</option>
+    </select>
+
+    <label>Target:</label>
+    <select id="target">
+      <option value="Store_1">Store 1</option>
+      <option value="Store_2">Store 2</option>
+    </select>
+
+    <label>Traffic:</label>
+    <select id="traffic">
+      <option value="Low">Low</option>
+      <option value="Medium" selected>Medium</option>
+      <option value="High">High</option>
+    </select>
+
+    <label>Weather:</label>
+    <select id="weather">
+      <option value="Clear" selected>Clear</option>
+      <option value="Rain">Rain</option>
+      <option value="Fog">Fog</option>
+    </select>
+
+    <button onclick="runSimulation()">▶ Run Smart Routing</button>
+  </section>
+
+  <section class="output">
+    <h2>📊 Simulation Output</h2>
+    <pre id="result">Waiting for simulation...</pre>
+  </section>
+
+  <section class="chart">
+    <h2>📈 ETA Comparison</h2>
+    <canvas id="etaChart"></canvas>
+  </section>
+
+  <section class="map">
+    <h2>🗺️ Route Visualization</h2>
+    <div id="map" style="height: 400px;" >[Map integration placeholder]</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

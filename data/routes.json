@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "source": "Warehouse_A",
+    "destination": "Store_1",
+    "distance": 120
+  },
+  {
+    "id": "R2",
+    "source": "Warehouse_A",
+    "destination": "Store_2",
+    "distance": 200
+  },
+  {
+    "id": "R3",
+    "source": "Warehouse_B",
+    "destination": "Store_1",
+    "distance": 150
+  },
+  {
+    "id": "R4",
+    "source": "Warehouse_A",
+    "destination": "Transit_Hub",
+    "distance": 70
+  },
+  {
+    "id": "R5",
+    "source": "Transit_Hub",
+    "destination": "Store_1",
+    "distance": 60
+  }
+]

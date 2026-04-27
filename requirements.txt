@@ -1,0 +1,9 @@
+flask
+networkx
+pandas
+scikit-learn
+joblib
+flask
+networkx
+
+gunicorn
